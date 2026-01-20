@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers (Wrangler v4) static assets deployment config
+  "name": "lifecurvebond",
+  "compatibility_date": "2026-01-20",
+  "assets": {
+    // This repo is a static site (HTML/CSS/JS) at the project root.
+    "directory": "."
+  }
+}
+
+

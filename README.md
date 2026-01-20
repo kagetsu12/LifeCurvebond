@@ -1,3 +1,15 @@
+# 部署（Cloudflare Workers + Static Assets）
+
+本仓库是纯静态站点（`*.html` + `css/` + `js/`）。已提供 `wrangler.jsonc`，可以直接用 Wrangler v4 部署静态资源。
+
+## 一键部署
+
+```bash
+npx wrangler deploy
+```
+
+如果你在 CI/托管平台里配置“Deploy Command”，保持为 `npx wrangler deploy` 即可。
+
 # LifeCurvebond - Lifestyle Blog Website
 
 A minimalist, clean lifestyle blog website featuring curated content across six categories: Fashion & Accessories, Health & Beauty, Home & Garden, Travel & Accommodation, Finance & Insurance, and Food & Beverage.
